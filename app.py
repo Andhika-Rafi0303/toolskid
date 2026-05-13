@@ -8,7 +8,7 @@ from PIL import Image
 import base64
 import io
 
-from input_data import render_input_data
+from input_data_1 import render_input_data
 from eda import render_eda
 from data_cleansing import render_cleansing
 from data_preprocessing import render_preprocessing
